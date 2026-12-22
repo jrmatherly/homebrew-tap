@@ -1,8 +1,8 @@
 class ClaudeMultipass < Formula
   desc "Switch Claude Desktop between claude.ai accounts without an email code"
   homepage "https://github.com/jrmatherly/claude-multipass"
-  url "https://github.com/jrmatherly/claude-multipass/archive/refs/tags/v0.16.0.tar.gz"
-  sha256 "d13f18c5be31ce9d8f20b7efc42a2a5e59c6924e8fdbcf923b53fe31127514d5"
+  url "https://github.com/jrmatherly/claude-multipass/archive/refs/tags/v0.16.1.tar.gz"
+  sha256 "3d1e49f684aa9244a82fe06b3f6f904d9e354ce3a0b7f6d56083192dfc739254"
   license "MIT"
   head "https://github.com/jrmatherly/claude-multipass.git", branch: "main"
 

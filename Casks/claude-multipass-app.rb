@@ -1,6 +1,6 @@
 cask "claude-multipass-app" do
-  version "0.16.0"
-  sha256 "a039081b28907bb55722745a18a2bda5a6456d2360c8c0611baad2eb41e294c8"
+  version "0.16.1"
+  sha256 "237af57f79bea4dd14674765cd00a9949a884d245496dd4025af81508cc3070a"
 
   url "https://github.com/jrmatherly/claude-multipass/releases/download/v#{version}/claude-multipass-app_#{version}_arm64.dmg"
   name "Claude Multipass"

@@ -3,10 +3,14 @@
   <channel>
     <title>Claude Multipass</title>
     <item>
-      <title>0.16.0</title>
-      <sparkle:version>0.16.0</sparkle:version>
+      <title>0.16.1</title>
+      <sparkle:version>0.16.1</sparkle:version>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[# Changelog
+
+## 0.16.1 (2026-12-22)
+
+- The updater built into the app is now Sparkle 2.11.0, which includes security fixes.
 
 ## 0.16.0 (2026-11-24)
 
@@ -221,7 +225,7 @@ First release as its own project. The tool lived as `bin/claude-desktop-account`
 - Renamed to `claude-multipass`; the profile store moves from `~/.config/dotfiles/claude-desktop-accounts` to `~/.config/claude-multipass/profiles` (with `backups/` beside it) once, automatically, on the first run that finds the old store.
 - `XDG_CONFIG_HOME` is honoured for the store's default parent.
 - The Raycast scripts call `claude-multipass` by name, with Homebrew's bin on PATH for Apple Silicon and Intel. Copy them to `~/.config/claude-multipass/raycast` before adding them to Raycast; the Homebrew `share` path changes on upgrade.]]></description>
-      <enclosure url="https://github.com/jrmatherly/claude-multipass/releases/download/v0.16.0/claude-multipass-app_0.16.0_arm64.dmg" length="3805577" type="application/octet-stream" sparkle:edSignature="NoD90nreqjqzdL4aL6Ry4UPlpK+F+cMwSb2Airws1Uy+rkN7ZQd3i8NUGfwqEHxVJMOS/JS1MUFKk2mSrfYpCA=="/>
+      <enclosure url="https://github.com/jrmatherly/claude-multipass/releases/download/v0.16.1/claude-multipass-app_0.16.1_arm64.dmg" length="3813343" type="application/octet-stream" sparkle:edSignature="IENlbS1uTqdIxldBJq9sdVwYGHKyNtBnqLDsPkDMEuRhf2Fp4okuYRxetTGyNboXXjdCJwYYlZZ2sgsS8zTMBQ=="/>
     </item>
   </channel>
 </rss>
